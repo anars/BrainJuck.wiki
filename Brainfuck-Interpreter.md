@@ -1,1 +1,1 @@
-.
+Interprets Brainfuck source code
