@@ -1,0 +1,1 @@
+Strips and optimizes Brainfuck source code.
