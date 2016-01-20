@@ -11,13 +11,16 @@ _For example:_
 
 `+.`
 
-It outputs ASCII 1 (one) to console.
+It outputs ASCII 1 (one) to the console.
 
-### Cell Overflow
+### Cell Wrapping
 
-Cell overflow occurs when an arithmetic operation attempts to create a numeric value that is too large to be represented within the available storage space.
+Interpreter wraps the cell value to back 0 (zero) when larger than 8-bit (2<sup>8</sup> − 1 = 255) and wraps back to 255 (two hundred fifty five) when the cell value is less than 0 (zero)
+_For example:_
 
-8 bits: maximum re-presentable value 28 − 1 = 255
+`--.`
+
+It outputs ASCII 254 (two hundred fifty four) "■" (black square) to the console.
 
 ### Dynamic Memory Allocation
 
@@ -33,15 +36,4 @@ However, it expands the memory size to 4 bytes, when you run this code below;
 
 `>>>+`
 
-
 Each memory cell 8-bit unsigned char, and initially set to 0 (zero).
-
-Each
-**Features:**
-* Unsigned char (8-bit) cells
-* Each cell initially set to zero
-* Wrapping cells
-* Allocate memory dynamically
-* Support 8 Brainfuck and debug commands
-
-**Usage:**
