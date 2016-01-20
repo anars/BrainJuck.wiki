@@ -1,7 +1,23 @@
-# What is it?
-**Brainfuck Interpreter** is a Java program that directly executes Brainfuck source code; parse the source code and perform its behavior directly.
+# What is Brainfuck Interpreter?
+**Brainfuck Interpreter** is a Java program that directly executes [Brainfuck](./What-is-Brainfuck) source code; parse the source code and perform its behavior directly.
 
-# Features
+# Usage
+
+`java -jar BrainJuck.jar interpreter [-debug] source_file`
+
+**source_file** - Full path to Brainfuck source code file.
+
+_For example:_
+
+`java -jar BrainJuck.jar interpreter /examples/Copyright.bf`
+
+**-debug** - Enables debug command # (hash / number sign), and also prints out executing stats at the end of the program.
+
+_For example:_
+
+`java -jar BrainJuck.jar interpreter -debug /examples/Copyright.bf`
+
+# Some Features
 
 ### Cell Type
 
