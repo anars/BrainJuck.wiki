@@ -13,7 +13,11 @@ _For example:_
 
 It outputs ASCII 1 (one) to console.
 
-### Cell Wrapping
+### Cell Overflow
+
+Cell overflow occurs when an arithmetic operation attempts to create a numeric value that is too large to be represented within the available storage space.
+
+8 bits: maximum re-presentable value 28 − 1 = 255
 
 ### Dynamic Memory Allocation
 
