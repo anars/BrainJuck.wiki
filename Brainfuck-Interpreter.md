@@ -1,10 +1,23 @@
+# What is it?
 **Brainfuck Interpreter** is a Java program that directly executes Brainfuck source code; parse the source code and perform its behavior directly.
 
-Some feaut
+# Features
 
-**Dynamic Memory Allocation**
+### Cell Type
 
-It allocates memory dynamically when the cell value increased or decreased.
+It uses 8-bit unsigned char memory cell, which are initially set to 0 (zero)
+
+_For example:_
+
+`+.`
+
+It outputs ASCII 1 (one) to console.
+
+### Cell Wrapping
+
+### Dynamic Memory Allocation
+
+It allocates memory dynamically when the cell value is increased or decreased.
 
 _For example:_
 
@@ -12,7 +25,7 @@ The Interpreter doesn't allocate memory, when you run this code below.
 
 `>>>`
 
-However, when you run this code below, it expands the memory size to 4 bytes.
+However, it expands the memory size to 4 bytes, when you run this code below;
 
 `>>>+`
 
