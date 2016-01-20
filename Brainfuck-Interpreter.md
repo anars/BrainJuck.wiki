@@ -6,3 +6,5 @@
 * Wrapping cells
 * Allocate memory dynamically
 * Support 8 Brainfuck and debug commands
+
+**Usage:**
