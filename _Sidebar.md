@@ -12,4 +12,5 @@
 
 **ASCII Characters**
 * [What is ASCII Characters?](./What-is-ASCII-Characters%3F)
+* [ASCII Character Codes](./ASCII-Character-Codes)
 * [How to Use the ASCII Character Codes?](./How-to-Use-the-ASCII-Character-Codes)
