@@ -33,7 +33,7 @@ Total Executing Time         : 31 milliseconds.
 Source Code Load Time        : 4 milliseconds.
 Command Execution Time       : 27 milliseconds.
 Number of Memory Cells Used  : 2
-Memory Dump                  :
+End of Execution Memory Dump :
 {010} 000  000  000  000  000  000  000 	{.} .  .  .  .  .  .  .
 ```
 
