@@ -11,4 +11,4 @@ Command | Description
    [    | Jumps past the matching ] if the byte at the data pointer is 0
    ]    | Jumps back to the matching [ if the byte at the data pointer is not 0
    
-   All characters other than ><+-.,[] should be considered comments and ignored.
+   All characters other than ><+-.,[] should be considered comments and ignored, except when you run the [Brainfuck Interpreter](./Brainfuck-Interpreter) with -debug parameter, command # (hash / number sign) prints out the memory.
