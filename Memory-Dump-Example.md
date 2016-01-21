@@ -1,18 +1,19 @@
-# Memory Dump Example
+The code at 
+[./tests/interpreter/Hello-Memory-Dump.bf](../../../anars/BrainJuck/blob/master/tests/interpreter/Hello-Memory-Dump.bf) shows you how to use _-debug_ paramter and # (hash / number sign) command.
 
-[./tests/interpreter/Hello-Memory-Dump.bf](../../../anars/BrainJuck/blob/master/tests/interpreter/Hello-Memory-Dump.bf)
+When you run the code :
 
 `java -jar BrainJuck.jar interpreter ./tests/interpreter/Hello-Memory-Dump.bf`
 
-Outputs :
+It only outputs :
 
 `Hello`
 
-When you run the same code with -debug parameter :
+However, when you run the same code with _-debug_ parameter :
 
 `java -jar BrainJuck.jar interpreter -debug ./tests/interpreter/Hello-Memory-Dump.bf`
 
-Interpreter executes # (hash / number sign) commands and outputs :
+Interpreter executes # (hash / number sign) command and outputs :
 
 ```
 
