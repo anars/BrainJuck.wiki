@@ -10,6 +10,9 @@
 * [Brainfuck Generator](./Brainfuck-Generator)
 * [Brainfuck Formatter](./Brainfuck-Formatter)
 
+**Examples**
+* [Memory Dump](./Memory-Dump-Example)
+
 **ASCII Characters**
 * [What is ASCII Characters?](./What-is-ASCII-Characters%3F)
 * [ASCII Character Codes](./ASCII-Character-Codes)
